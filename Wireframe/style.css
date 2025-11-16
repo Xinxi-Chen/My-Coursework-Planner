@@ -52,11 +52,6 @@ main {
   max-width: var(--container);
   margin: 0 auto calc(var(--space) * 4) auto;
 }
-footer {
-  position: fixed;
-  bottom: 0;
-  text-align: center;
-}
 /* ====== Articles Grid Layout ====
 Setting the rules for how articles are placed in the main element.
 Inspect this in Devtools and click the "grid" button in the Elements view
@@ -71,6 +66,7 @@ main {
   > *:first-child {
     grid-column: span 2;
   }
+  padding-bottom: 70px;
 }
 /* ====== Article Layout ====== 
 Setting the rules for how elements are placed in the article. 
@@ -97,4 +93,5 @@ footer {
   left: 0;
   right: 0;
   width: 100%;
+  text-align: center;
 }
